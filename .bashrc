@@ -5,7 +5,7 @@
 # If not running interactively, don't do anything
 [[ $- != *i* ]] && return
 
-export PATH=$PATH:/home/zach/.bin
+export PATH=$PATH:/home/zach/.bin:/home/zach/.local/bin
 
 alias ll='ls -lh --color=auto'
 alias grep='rg --color=auto'
@@ -18,4 +18,4 @@ alias secret='read -sp "Vault Passphrase: " VAULTPASS && export VAULTPASS'
 alias unsecret='unset VAULTPASS'
 
 # PS1='[\u@\h \W]\$ '
-PS1='\u -> \W \!:\# \$ '
+PS1='[\#] \u@\h | \W \$ '
